@@ -75,15 +75,15 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
         {/* Quick Nav Dropdown & Role Selector */}
         <div className="flex items-center gap-2 flex-wrap">
           {/* Role Switcher */}
-          <div className="bg-slate-800 p-1 rounded-xl flex items-center gap-1 border border-slate-700 overflow-x-auto max-w-full">
+          <div className="bg-slate-800 p-1 rounded-xl flex items-center gap-1 border border-slate-700 overflow-x-auto max-w-full no-scrollbar shrink-0">
             <button
               onClick={() => {
                 onRoleChange('siswa');
                 onScreenChange('dashboard');
               }}
-              className={`flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-semibold transition-all ${
+              className={`flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold whitespace-nowrap transition-all ${
                 currentRole === 'siswa'
-                  ? 'bg-blue-600 text-white shadow-sm'
+                  ? 'bg-blue-600 text-white shadow-xs'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-700/50'
               }`}
             >
@@ -95,9 +95,9 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
                 onRoleChange('guru');
                 onScreenChange('teacher_dashboard');
               }}
-              className={`flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-semibold transition-all ${
+              className={`flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold whitespace-nowrap transition-all ${
                 currentRole === 'guru'
-                  ? 'bg-indigo-600 text-white shadow-sm'
+                  ? 'bg-indigo-600 text-white shadow-xs'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-700/50'
               }`}
             >
@@ -109,9 +109,9 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
                 onRoleChange('admin');
                 onScreenChange('admin_dashboard');
               }}
-              className={`flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-semibold transition-all ${
+              className={`flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold whitespace-nowrap transition-all ${
                 currentRole === 'admin'
-                  ? 'bg-emerald-600 text-white shadow-sm'
+                  ? 'bg-emerald-600 text-white shadow-xs'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-700/50'
               }`}
             >
@@ -123,9 +123,9 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
                 onRoleChange('kepala_sekolah');
                 onScreenChange('principal_dashboard');
               }}
-              className={`flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-semibold transition-all ${
+              className={`flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold whitespace-nowrap transition-all ${
                 currentRole === 'kepala_sekolah'
-                  ? 'bg-amber-600 text-white shadow-sm'
+                  ? 'bg-amber-600 text-white shadow-xs'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-700/50'
               }`}
             >

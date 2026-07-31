@@ -129,14 +129,14 @@ export const AdminExamManagerScreen: React.FC<AdminExamManagerScreenProps> = ({
               </span>
             </div>
 
-            <div className="grid grid-cols-2 gap-2 text-[10px] bg-slate-50 dark:bg-slate-900/60 p-2.5 rounded-2xl border border-slate-100 dark:border-slate-700/40">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[10px] bg-slate-50 dark:bg-slate-900/60 p-2.5 rounded-2xl border border-slate-100 dark:border-slate-700/40">
               <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
-                <Clock className="w-3.5 h-3.5 text-blue-500" />
+                <Clock className="w-3.5 h-3.5 text-blue-500 shrink-0" />
                 <span>Durasi: {schedule.durationMinutes} Menit ({schedule.totalQuestions} Soal)</span>
               </div>
               <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
-                <Users className="w-3.5 h-3.5 text-indigo-500" />
-                <span>Target: {schedule.classTarget.join(', ')}</span>
+                <Users className="w-3.5 h-3.5 text-indigo-500 shrink-0" />
+                <span className="truncate">Target: {schedule.classTarget.join(', ')}</span>
               </div>
             </div>
 

@@ -121,21 +121,21 @@ export const AdminMasterDataScreen: React.FC<AdminMasterDataScreenProps> = ({
           classList.map((item) => (
             <div
               key={item.id}
-              className="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200 dark:border-slate-700/80 shadow-sm flex items-center justify-between"
+              className="bg-white dark:bg-slate-800 p-3.5 rounded-2xl border border-slate-200 dark:border-slate-700/80 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-3"
             >
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950/80 text-indigo-600 dark:text-indigo-400 font-black text-xs flex items-center justify-center border border-indigo-200 dark:border-indigo-800">
+              <div className="flex items-center gap-3 min-w-0 flex-1">
+                <div className="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950/80 text-indigo-600 dark:text-indigo-400 font-black text-xs flex items-center justify-center border border-indigo-200 dark:border-indigo-800 shrink-0">
                   {item.code}
                 </div>
-                <div>
-                  <h4 className="text-xs font-bold text-slate-900 dark:text-white">{item.name}</h4>
-                  <div className="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5">
+                <div className="min-w-0 flex-1">
+                  <h4 className="text-xs font-bold text-slate-900 dark:text-white truncate">{item.name}</h4>
+                  <div className="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5 truncate">
                     Wali Kelas: <span className="font-semibold text-slate-700 dark:text-slate-300">{item.homeroomTeacher}</span>
                   </div>
                 </div>
               </div>
 
-              <div className="text-right">
+              <div className="pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100 dark:border-slate-700/60 flex items-center justify-end">
                 <span className="text-[11px] font-bold text-slate-800 dark:text-slate-200 bg-slate-100 dark:bg-slate-700 px-2.5 py-1 rounded-lg">
                   {item.studentCount} Siswa
                 </span>
@@ -146,26 +146,26 @@ export const AdminMasterDataScreen: React.FC<AdminMasterDataScreenProps> = ({
           subjectList.map((subj) => (
             <div
               key={subj.id}
-              className="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200 dark:border-slate-700/80 shadow-sm flex items-center justify-between"
+              className="bg-white dark:bg-slate-800 p-3.5 rounded-2xl border border-slate-200 dark:border-slate-700/80 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-3"
             >
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/80 text-blue-600 dark:text-blue-400 font-black text-xs flex items-center justify-center border border-blue-200 dark:border-blue-800">
+              <div className="flex items-center gap-3 min-w-0 flex-1">
+                <div className="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/80 text-blue-600 dark:text-blue-400 font-black text-xs flex items-center justify-center border border-blue-200 dark:border-blue-800 shrink-0">
                   {subj.code}
                 </div>
-                <div>
-                  <div className="flex items-center gap-2">
-                    <h4 className="text-xs font-bold text-slate-900 dark:text-white">{subj.name}</h4>
+                <div className="min-w-0 flex-1">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <h4 className="text-xs font-bold text-slate-900 dark:text-white truncate">{subj.name}</h4>
                     <span className="text-[9px] font-bold uppercase bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-2 py-0.5 rounded-md">
                       {subj.category}
                     </span>
                   </div>
-                  <div className="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5">
+                  <div className="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5 truncate">
                     Pengampu Utama: <span className="font-semibold text-slate-700 dark:text-slate-300">{subj.teacherInCharge}</span>
                   </div>
                 </div>
               </div>
 
-              <div className="flex gap-1.5">
+              <div className="pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100 dark:border-slate-700/60 flex items-center justify-end gap-1.5">
                 <button
                   onClick={() => alert(`Edit Mata Pelajaran ${subj.name}`)}
                   className="p-1.5 bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-lg hover:bg-slate-200 transition-all"
