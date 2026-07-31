@@ -1,0 +1,6 @@
+{
+  "name": "Secure Exam Mobile (SEM) - SMAN 15 Semarang",
+  "description": "Konsep visual UI/UX High-Fidelity Aplikasi Secure Exam Mobile (SEM) SMA Negeri 15 Semarang lengkap dengan fitur anti-curang, monitoring real-time guru, dan portal siswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
